@@ -54,10 +54,10 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "5": 6161
   },
   "num_ratings": 7331,
-  "support_threads": 70,
-  "support_threads_resolved": 56,
+  "support_threads": 69,
+  "support_threads_resolved": 55,
   "active_installs": 10000000,
-  "downloaded": 927130131,
+  "downloaded": 927239889,
   "last_updated": "2026-11-24 2:05pm GMT",
   "added": "2016-05-30",
   "homepage": "https://elementor.com/?utm_source=wp-plugins&utm_campaign=plugin-uri&utm_medium=wp-dash",
@@ -77,7 +77,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "2x": "https://ps.w.org/elementor/assets/icon-256x256.gif?rev=3444228"
   },
   "_sourceUrl": "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request[browse]=popular&request[per_page]=25",
-  "_extractedAt": "2026-11-28T11:32:47.408Z"
+  "_extractedAt": "2026-11-29T14:33:53.313Z"
 }
 ```
 
